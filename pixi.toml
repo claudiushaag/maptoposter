@@ -1,0 +1,49 @@
+[workspace]
+authors = ["Claudius Haag <claudius.haag@mib.uni-stuttgart.de>"]
+channels = ["conda-forge"]
+name = "maptoposter"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+create = "python create_map_poster.py"
+
+[dependencies]
+certifi = "*"
+charset-normalizer = "*"
+contourpy = "*"
+cycler = "*"
+flake8 = "*"
+fonttools = "*"
+geographiclib = "*"
+geopandas = "*"
+geopy = "*"
+idna = "*"
+kiwisolver = "*"
+lat_lon_parser = "*"
+matplotlib = "*"
+mccabe = "*"
+networkx = "*"
+numpy = "*"
+osmnx = "*"
+packaging = "*"
+pandas = "*"
+pillow = "*"
+pycodestyle = "*"
+pyflakes = "*"
+pyogrio = "*"
+pyparsing = "*"
+pyproj = "*"
+python-dateutil = "*"
+pytz = "*"
+requests = "*"
+scipy = "*"
+types-requests = "*"
+shapely = "*"
+six = "*"
+tqdm = "*"
+tzdata = "*"
+urllib3 = "*"
+
+[pypi-dependencies]
+maptoposter = { path = ".", editable = true }
